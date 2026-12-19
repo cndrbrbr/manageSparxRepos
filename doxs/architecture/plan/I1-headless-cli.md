@@ -2,7 +2,7 @@
 
 **Status:** Proposal – awaiting developer approval. No code changed.
 System plan: findethedox `doxs/architecture/plan/orchestrator-implementation-plan.md`, increment I1.
-ADRs: findethedox ADR-002 (CLI contract), ADR-003 (deterministic paths) – *Proposed*.
+ADRs: findethedox ADR-002 (CLI contract), ADR-003 (deterministic paths) – *Accepted* (2026-12-19).
 Decisions: Q2 Windows main environment, Q3 replace `_n` folders, Q5 pytest + GitHub Actions.
 
 ## 1. Changes
